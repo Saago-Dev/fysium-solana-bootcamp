@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fysium Traumatología - Registro On-Chain en Solana
 
-## Getting Started
+Aplicación Web3 desarrollada con Next.js y Rust (Solana) para registrar y verificar sesiones de traumatología y fisioterapia en la blockchain de Solana (Devnet).
 
-First, run the development server:
+## Datos del Despliegue (Solana Devnet)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+* **Program ID:** `3XMvGGuhBLjaAFnZeoCibH2UDLhQvvVGD9gteYorYG65`
+* **Red:** Solana Devnet
+* **Explorador:** [Ver programa en Solana Explorer](https://solana.com[3XMvGGuhBLjaAFnZeoCibH2UDLhQvvVGD9gteYorYG65]?cluster=devnet)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Capturas de Pantalla
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+*(Arrastra aquí tus capturas de pantalla de la app funcionando o del despliegue en Solana Playground)*
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tecnologías Utilizadas
 
-## Learn More
+* **Smart Contract:** Rust (`solana-program`)
+* **Frontend:** Next.js, React, TypeScript
+* **Blockchain:** Solana Devnet
 
-To learn more about Next.js, take a look at the following resources:
+## Instalación y Uso Local
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clona este repositorio:
+   ```bash
+   git clone [URL_DE_TU_REPOSITORIO]
+   ```
+2. Instala las dependencias y ejecuta el servidor local:
+   ```bash
+   npm install
+   npm run dev
+   ```
+3. Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
